@@ -44,8 +44,7 @@ h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
 .label { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 
 header.hero { padding-block: 4.5rem 3rem; display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 2rem; }
-.mark { width: 112px; height: 112px; border-radius: 50%; border: 2px solid var(--accent); display: grid; place-items: center;
-  font-family: var(--display); font-weight: 700; font-size: 40px; color: var(--accent); }
+.photo { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); background: var(--surface); }
 .hero h1 { font-size: clamp(2.6rem, 6.5vw, 4.6rem); line-height: 1; font-weight: 700; letter-spacing: -.02em; }
 .hero .role { font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 2.6vw, 1.7rem); line-height: 1.25; margin-top: 1rem; max-width: 30ch; }
 .hero .role em { font-style: normal; color: var(--accent); }
@@ -96,7 +95,7 @@ footer h2 { font-size: 1.6rem; }
 @media (max-width: 760px) {
   header.hero, section { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   header.hero { padding-block: 2.5rem 2rem; }
-  .mark { width: 72px; height: 72px; font-size: 26px; }
+  .photo { width: 112px; height: 112px; }
   .scale { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work, .ask .grid { grid-template-columns: minmax(0, 1fr); }
   ol.path li { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
@@ -111,7 +110,7 @@ footer h2 { font-size: 1.6rem; }
 <body>
 <div class="wrap">
   <header class="hero">
-    <div><div class="mark" aria-hidden="true">SC</div></div>
+    <div><img class="photo" src="images/headshot.jpg" width="160" height="160" alt="Sly Cann"></div>
     <div>
       <h1>Sly Cann</h1>
       <p class="role">Engineering leader who makes <em>AI, platforms and compliance</em> work at scale.</p>
